@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.api.framework.runners.TestRunner" time="5.347" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\project\target\test-classes;D:\project\target\classes;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\Admin\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\Admin\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-junit\7.14.0\cucumber-junit-7.14.0.jar;C:\Users\Admin\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\Admin\.m2\repository\org\apache\groovy\groovy\4.0.11\groovy-4.0.11.jar;C:\Users\Admin\.m2\repository\org\apache\groovy\groovy-xml\4.0.11\groovy-xml-4.0.11.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Admin\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Admin\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Admin\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Admin\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Admin\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\Admin\.m2\repository\org\apache\groovy\groovy-json\4.0.11\groovy-json-4.0.11.jar;C:\Users\Admin\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\Admin\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\Admin\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\Admin\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Admin\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25\bin"/>
+    <property name="sun.java.command" value="C:\Users\Admin\AppData\Local\Temp\surefire13132773365216720494\surefirebooter-20251219224646602_3.jar C:\Users\Admin\AppData\Local\Temp\surefire13132773365216720494 2025-12-19T22-46-46_458-jvmRun1 surefire-20251219224646602_1tmp surefire_0-20251219224646602_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\project\target\test-classes;D:\project\target\classes;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\Admin\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\Admin\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-junit\7.14.0\cucumber-junit-7.14.0.jar;C:\Users\Admin\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\Admin\.m2\repository\org\apache\groovy\groovy\4.0.11\groovy-4.0.11.jar;C:\Users\Admin\.m2\repository\org\apache\groovy\groovy-xml\4.0.11\groovy-xml-4.0.11.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Admin\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Admin\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Admin\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Admin\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Admin\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\Admin\.m2\repository\org\apache\groovy\groovy-json\4.0.11\groovy-json-4.0.11.jar;C:\Users\Admin\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\Admin\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\Admin\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\Admin\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Admin\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Admin"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-25"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\project"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Admin\AppData\Local\Temp\surefire13132773365216720494\surefirebooter-20251219224646602_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.1+8-LTS-27"/>
+    <property name="user.name" value="Admin"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Admin\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Admin\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.1"/>
+    <property name="user.dir" value="D:\project"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\Admin\Downloads\apache-maven-3.9.11-bin (1)\apache-maven-3.9.11\bin;C:\Users\Admin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA 2025.2.2\bin;C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.1+8-LTS-27"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="Create User with Dynamic Data from Template #1" classname="Dynamic API Testing" time="2.076">
+    <system-out><![CDATA[
+Scenario Outline: Create User with Dynamic Data from Template # src/test/java/com/api/framework/features/DynamicTest.feature:18
+  Given set the URL 'baseUrl'                                 # com.api.framework.stepdefinitions.GenericSteps.set_the_base_url(java.lang.String)
+  And Set header 'Content-Type' and 'application/json'        # com.api.framework.stepdefinitions.GenericSteps.set_header_key_and_value(java.lang.String,java.lang.String)
+  And Set header 'Accept' and '*/*'                           # com.api.framework.stepdefinitions.GenericSteps.set_header_key_and_value(java.lang.String,java.lang.String)
+  And I prepare payload from template "user.json" with data:  # com.api.framework.stepdefinitions.GenericSteps.i_prepare_payload_from_template_with_data(java.lang.String,io.cucumber.datatable.DataTable)
+    | name | Manikandan |
+    | job  | Admin      |
+  When i send the 'POST' request endpoint '/users'            # com.api.framework.stepdefinitions.GenericSteps.i_send_the_request_endpoint(java.lang.String,java.lang.String)
+Response Status: 201
+Response Body: {
+  "name": "Manikandan",
+  "job": "Admin",
+  "id": 11,
+  "createdAt": "2023-01-01T00:00:00.000Z"
+}
+  Then validate the Status code '201'                         # com.api.framework.stepdefinitions.GenericSteps.validate_the_status_code(java.lang.String)
+  And validate response against "User" POJO with data:        # com.api.framework.stepdefinitions.GenericSteps.validate_response_against_pojo_with_data(java.lang.String,io.cucumber.datatable.DataTable)
+    | name | Manikandan |
+    | job  | Admin      |
+]]></system-out>
+  </testcase>
+  <testcase name="Create User with Dynamic Data from Template #2" classname="Dynamic API Testing" time="0.898">
+    <system-out><![CDATA[
+Scenario Outline: Create User with Dynamic Data from Template # src/test/java/com/api/framework/features/DynamicTest.feature:19
+  Given set the URL 'baseUrl'                                 # com.api.framework.stepdefinitions.GenericSteps.set_the_base_url(java.lang.String)
+  And Set header 'Content-Type' and 'application/json'        # com.api.framework.stepdefinitions.GenericSteps.set_header_key_and_value(java.lang.String,java.lang.String)
+  And Set header 'Accept' and '*/*'                           # com.api.framework.stepdefinitions.GenericSteps.set_header_key_and_value(java.lang.String,java.lang.String)
+  And I prepare payload from template "user.json" with data:  # com.api.framework.stepdefinitions.GenericSteps.i_prepare_payload_from_template_with_data(java.lang.String,io.cucumber.datatable.DataTable)
+    | name | Karthik   |
+    | job  | Developer |
+  When i send the 'POST' request endpoint '/users'            # com.api.framework.stepdefinitions.GenericSteps.i_send_the_request_endpoint(java.lang.String,java.lang.String)
+Response Status: 201
+Response Body: {
+  "name": "Karthik",
+  "job": "Developer",
+  "id": 11,
+  "createdAt": "2023-01-01T00:00:00.000Z"
+}
+  Then validate the Status code '201'                         # com.api.framework.stepdefinitions.GenericSteps.validate_the_status_code(java.lang.String)
+  And validate response against "User" POJO with data:        # com.api.framework.stepdefinitions.GenericSteps.validate_response_against_pojo_with_data(java.lang.String,io.cucumber.datatable.DataTable)
+    | name | Karthik   |
+    | job  | Developer |
+]]></system-out>
+  </testcase>
+  <testcase name="Get User Details without Body" classname="Dynamic API Testing" time="0.806">
+    <system-out><![CDATA[
+Scenario: Get User Details without Body             # src/test/java/com/api/framework/features/DynamicTest.feature:21
+  Given set the URL 'baseUrl'                       # com.api.framework.stepdefinitions.GenericSteps.set_the_base_url(java.lang.String)
+  And Set header 'Accept' and '*/*'                 # com.api.framework.stepdefinitions.GenericSteps.set_header_key_and_value(java.lang.String,java.lang.String)
+  When i send the 'GET' request endpoint '/users/1' # com.api.framework.stepdefinitions.GenericSteps.i_send_the_request_endpoint(java.lang.String,java.lang.String)
+Response Status: 200
+Response Body: {
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-markets"
+  }
+}
+  Then validate the Status code '200'               # com.api.framework.stepdefinitions.GenericSteps.validate_the_status_code(java.lang.String)
+  And validate response data 'username' with 'Bret' # com.api.framework.stepdefinitions.GenericSteps.validate_response_data_with(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Update User Details" classname="Dynamic API Testing" time="0.46">
+    <system-out><![CDATA[
+Scenario: Update User Details                                # src/test/java/com/api/framework/features/DynamicTest.feature:28
+  Given set the URL 'baseUrl'                                # com.api.framework.stepdefinitions.GenericSteps.set_the_base_url(java.lang.String)
+  And Set header 'Content-Type' and 'application/json'       # com.api.framework.stepdefinitions.GenericSteps.set_header_key_and_value(java.lang.String,java.lang.String)
+  And I prepare payload from template "user.json" with data: # com.api.framework.stepdefinitions.GenericSteps.i_prepare_payload_from_template_with_data(java.lang.String,io.cucumber.datatable.DataTable)
+    | name | Senthil |
+    | job  | Tester  |
+  When i send the 'PUT' request endpoint '/users/2'          # com.api.framework.stepdefinitions.GenericSteps.i_send_the_request_endpoint(java.lang.String,java.lang.String)
+Response Status: 200
+Response Body: {
+  "name": "Senthil",
+  "job": "Tester",
+  "id": 2,
+  "createdAt": "2023-01-01T00:00:00.000Z"
+}
+  Then validate the Status code '200'                        # com.api.framework.stepdefinitions.GenericSteps.validate_the_status_code(java.lang.String)
+  And validate response against "User" POJO with data:       # com.api.framework.stepdefinitions.GenericSteps.validate_response_against_pojo_with_data(java.lang.String,io.cucumber.datatable.DataTable)
+    | name | Senthil |
+    | job  | Tester  |
+]]></system-out>
+  </testcase>
+  <testcase name="Delete User" classname="Dynamic API Testing" time="0.413">
+    <system-out><![CDATA[
+Scenario: Delete User                                  # src/test/java/com/api/framework/features/DynamicTest.feature:40
+  Given set the URL 'baseUrl'                          # com.api.framework.stepdefinitions.GenericSteps.set_the_base_url(java.lang.String)
+  When i send the 'DELETE' request endpoint '/users/2' # com.api.framework.stepdefinitions.GenericSteps.i_send_the_request_endpoint(java.lang.String,java.lang.String)
+Response Status: 200
+Response Body: {}
+  Then validate the Status code '200'                  # com.api.framework.stepdefinitions.GenericSteps.validate_the_status_code(java.lang.String)
+]]></system-out>
+  </testcase>
+</testsuite>
